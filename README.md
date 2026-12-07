@@ -1,1 +1,1 @@
-# inapsis-privacidad
+# sinapsis-privacidad
